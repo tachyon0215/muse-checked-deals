@@ -1,0 +1,6 @@
+[
+  { "file": "1-deals.png", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-deal.png", "path": "#/deal/sony-xm5-bestbuy", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-deals-phone.png", "path": "#/", "viewport": { "width": 390, "height": 844 } },
+  { "file": "4-deal-phone.png", "path": "#/deal/airpods-pro-3-amazon", "viewport": { "width": 390, "height": 844 } }
+]
